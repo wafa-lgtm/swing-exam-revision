@@ -352,7 +352,7 @@ private void confirmQuit() {
 </div></section>
 
 <footer class="w" style="padding:26px 20px 48px;color:var(--mut);font-size:14px">Built from Dr. Izountar's HCI Java Swing Labs 1.1 to 3.2 (University of Algiers 1). Your answers and review pile stay in this browser only. <span id="offline"></span></footer>
-<script>{const o=document.getElementById('offline');if('serviceWorker' in navigator&&location.protocol==='https:'&&location.hostname.endsWith('github.io')){navigator.serviceWorker.register('sw.js').then(()=>navigator.serviceWorker.ready).then(()=>{o.textContent='✓ Saved for offline use: it opens even without internet.';o.style.color='#7ee0a5'}).catch(()=>{o.textContent='Offline copy not available in this browser.'})}}</script>
+<script>{const o=document.getElementById('offline');if('serviceWorker' in navigator&&location.protocol==='https:'&&(location.hostname.endsWith('github.io')||location.hostname.endsWith('githack.com'))){navigator.serviceWorker.register('sw.js').then(()=>navigator.serviceWorker.ready).then(()=>{o.textContent='✓ Saved for offline use: it opens even without internet.';o.style.color='#7ee0a5'}).catch(()=>{o.textContent='Offline copy not available in this browser.'})}}</script>
 
 <script>
 {
