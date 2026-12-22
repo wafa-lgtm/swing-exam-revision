@@ -52,4 +52,4 @@ python3 -m http.server 8000
 
 ## Development
 
-Built with AI assistance (Claude).
+Built with AI assistance.
