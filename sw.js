@@ -1,6 +1,6 @@
 // Offline cache for the revision page. Bump VERSION when index.html changes.
-const VERSION = 'swing-rev-v1';
-const CORE = ['./', './index.html', './manifest.webmanifest', './icon-180.png', './icon-192.png', './icon-512.png'];
+const VERSION = 'swing-rev-v2';
+const CORE = ['./', './index.html', './pen.js?v=1', './manifest.webmanifest', './icon-180.png', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(CORE)).then(() => self.skipWaiting()));
